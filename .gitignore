@@ -1,0 +1,23 @@
+# 系统与编辑器
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.swp
+.vscode/
+.idea/
+
+# 日志与临时文件
+*.log
+tmp/
+*.tmp
+
+# Android 构建产物（构建脚本用系统临时目录，此处仅作保险）
+android/build/
+android/bin/
+*.idsig
+
+# 签名材料绝不入库
+*.p12
+*.jks
+*.keystore
+*password*.dpapi
