@@ -26,7 +26,9 @@
 
 ## 安卓安装
 
-将 [生辰日历 APK](dist/ShengchenCalendar-1.1.7.apk) 传到手机，打开安装包。支持 Android 8.0 及以上，使用系统 Android WebView，安装后可离线使用。
+将 [生辰日历 APK](https://github.com/Acutecheng/birthday-calendar/releases/latest) 传到手机，打开安装包。支持 Android 8.0 及以上，使用系统 Android WebView，安装后可离线使用。
+
+历史版本见 [Releases](https://github.com/Acutecheng/birthday-calendar/releases)。
 
 在电脑版右上角的菜单选择「导出备份」，把 JSON 文件传到手机，再在安卓端选择「导入备份」。如只想保留自己的记录，可在安卓端生日簿底部先清空示例数据。
 
